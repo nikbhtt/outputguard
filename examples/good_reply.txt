@@ -1,0 +1,5 @@
+Sure, here is the triage result:
+
+```json
+{"category": "delivery", "priority": 2, "summary": "Parcel marked delivered but customer has not received it.", "order_id": "ORD-104233", "tags": ["courier", "missing"]}
+```

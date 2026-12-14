@@ -1,0 +1,12 @@
+{
+  "type": "object",
+  "required": ["category", "priority", "summary"],
+  "additionalProperties": false,
+  "properties": {
+    "category": {"enum": ["billing", "delivery", "account", "technical", "other"]},
+    "priority": {"type": "integer", "minimum": 1, "maximum": 4},
+    "summary": {"type": "string", "minLength": 10, "maxLength": 240},
+    "order_id": {"type": ["string", "null"], "pattern": "^ORD-[0-9]{6}$"},
+    "tags": {"type": "array", "items": {"type": "string", "maxLength": 30}, "maxItems": 5}
+  }
+}

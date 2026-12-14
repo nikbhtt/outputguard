@@ -1,0 +1,7 @@
+{
+  "pii": "redact",
+  "secrets": "reject",
+  "banned_terms": ["guaranteed refund", "legal advice"],
+  "banned_action": "reject",
+  "max_chars": 8000
+}
